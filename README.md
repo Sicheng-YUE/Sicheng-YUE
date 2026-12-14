@@ -16,5 +16,5 @@ I work on **trustworthy medical AI** — uncertainty-aware medical image analysi
 
 ## Selected projects
 
-- [Xunwen (循文)](https://github.com/Sicheng-YUE/Xunwen) — local-first academic paper reader with an AI-adaptive visual workbench
+- [Peruse (循文)](https://github.com/Sicheng-YUE/Peruse) — local-first academic paper reader with an AI-adaptive visual workbench
 - [sicheng-yue.github.io](https://github.com/Sicheng-YUE/Sicheng-YUE.github.io) — personal academic homepage
